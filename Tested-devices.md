@@ -1,5 +1,6 @@
-| Manufacturer | Model       | Plugin versions | Comments |
-|--------------|-------------|-----------------|----------|
-| Occhio       | Mito largo  | 0.3.0           |          |
-| Occhio       | Mito raggio | 0.3.0           |          |
-| Occhio       | Sento       | 0.3.0           |          |
+| Vendor | Model | Fixture ID | Type | Control types | Comments |
+|--------|-------|------------|------|---------------|----------|
+| Casambi | DALI 1xDIM [A0] | 93 | Luminaire | dimmer | |
+| Occhio | Mito largo | 10045 | Luminaire | dimmer, vertical, temperature | |
+| Occhio | Mito raggio | 10046 | Luminaire | dimmer, vertical, temperature | |
+| Occhio | Sento | 816 | Luminaire | dimmer, vertical | |
